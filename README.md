@@ -13,7 +13,7 @@ A question-answering app over 25 Wikipedia articles about AI, built without a RA
 <br>`Python` `Embeddings` `BM25` `Cross-encoder reranking` `AWS Bedrock`
 
 ### 💬 ReceptaDesk
-An AI receptionist for chiropractic clinics. When the front desk misses a call, it texts the caller back, answers their questions and books the visit. My safety tests caught it offering to book someone with chest pain, so I fixed the prompt and it then passed all 56 checks. Try to throw it off, but use made-up details.
+An AI receptionist designed for chiropractic clinics, which I built as a solo startup. When the front desk misses a call, it texts the caller back, answers their questions and books the visit. My safety tests caught it offering to book a test patient with chest pain, so I fixed the prompt and it then passed all 56 checks. Try to throw it off, but use made-up details.
 
 **[Text the live demo](https://recepta-desk-website.vercel.app/chat)** · [Clinic dashboard](https://recepta-desk-website.vercel.app/demo/dashboard)
 <br>`Gemini on Vertex AI` `Tool calling` `Next.js` `TypeScript` `Postgres` `AWS Lambda`
