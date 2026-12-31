@@ -37,7 +37,8 @@ Which phone customers are about to leave? I compared logistic regression written
 - **Frontend:** Next.js, React, Tailwind CSS
 - **Languages:** Python, SQL, TypeScript, JavaScript, C++, C#, Java
 
-🌱 **Learning now:** Andrew Ng's Machine Learning Specialization and the ML Engineer Associate certification.
+🎓 **Completed:** Andrew Ng's [Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction)
+<br>🌱 **Learning now:** AI engineering
 
 ---
 
