@@ -1,48 +1,44 @@
 # 👋 Hi, I'm Colin Maloney
 
-CS graduate from Florida State University (May 2026) with a focus on **Data Engineering** and **Backend Development**. I enjoy turning messy, unstructured data into something queryable and useful.
+I'm an AI engineer who builds LLM apps and the data systems behind them, then tests them until I know where they break. I graduated in computer science from Florida State in May 2026.
 
-## 🔭 What I'm Working On
+**[See my portfolio](https://resume-site-peach-eight.vercel.app)** · **[Message me on LinkedIn](https://www.linkedin.com/in/colinpmaloney)**
 
-- **Telco Customer Churn** — Comparing Logistic Regression vs. Neural Network on the IBM Telco dataset. Documenting the full ML lifecycle: data preprocessing, model architecture, hyperparameter tuning, and evaluation. Built with NumPy, TensorFlow/Keras, and Scikit-learn.
+## 🚀 Projects you can try
 
-- **ML Engineer Associate Certification** — Actively studying and completing Andrew NG's Machine Learning Specialization (Stanford Online), bridging supervised learning fundamentals with advanced neural network concepts.
+### 📚 RAG from scratch
+A question-answering app over 25 Wikipedia articles about AI, built without a RAG framework. Search found the right facts for 55 of 56 test questions, and the app answered 51 correctly. It also declined all 11 questions it couldn't answer. An AI assistant graded the answers, and I haven't checked the grades by hand yet.
 
-## 🛠 Projects
+**[Open the live app](https://rag-visualization-gules.vercel.app/)** · [Code and write-up](https://github.com/colinpmaloney/RAG)
+<br>`Python` `Embeddings` `BM25` `Cross-encoder reranking` `AWS Bedrock`
 
-**[Telco Customer Churn](https://github.com/colinpmaloney/Telco-Customer-Churn)**
-Head-to-head comparison of Logistic Regression vs. Neural Network for churn prediction. Documents the full tuning process — early stopping, regularization, threshold calibration — with a focus on understanding *why* each technique works.
+### 💬 ReceptaDesk
+An AI receptionist for chiropractic clinics. When the front desk misses a call, it texts the caller back, answers their questions and books the visit. Try to throw it off, but use made-up details.
 
-**[House of Representatives Stock Tracker](https://github.com/colinpmaloney/HouseRep-Trades)**
-Python desktop app automating the extraction of congressional stock trade data from official U.S. Clerk sources. SQLite database with Qt/PySide6 GUI for querying and filtering trades.
+**[Text the live demo](https://recepta-desk-website.vercel.app/chat)** · [Clinic dashboard](https://recepta-desk-website.vercel.app/demo/dashboard)
+<br>`Next.js` `TypeScript` `Postgres` `AWS Lambda`
 
-**Track Tracker**
-Data platform that detects emerging music tracks before they hit mainstream charts by monitoring Spotify and Soundcloud signals. Built with Airflow, AWS, PostgreSQL, FastAPI, and Next.JS.
+### 📉 Telco Churn
+Which phone customers are about to leave? I compared logistic regression written by hand in NumPy, a neural network and XGBoost on about 7,000 customer records. XGBoost scored best (F1 of 0.66) and trained about 57 times faster than the neural network.
 
-## 💡 Interests
+**[Try the model](https://telco-customer-churn-kappa.vercel.app/)** · [Code and results](https://github.com/colinpmaloney/Telco-Customer-Churn)
+<br>`Python` `NumPy` `TensorFlow` `scikit-learn` `XGBoost`
 
-- Machine Learning
-- Artificial Intelligence
-- Data Engineering
-- Backend systems
-- Music production
+## 🛠 More projects
 
-## 🧰 Tech Stack
+- **Track Tracker** looks for rising songs before they chart, using Spotify and SoundCloud signals. Built with Airflow, AWS, PostgreSQL, FastAPI and Next.js. [Backend](https://github.com/colinpmaloney/Track-Tracker-Backend) · [Frontend](https://github.com/colinpmaloney/Track-Tracker-Frontend)
+- **[House of Representatives Stock Tracker](https://github.com/colinpmaloney/HouseRep-Trades)** is a Python desktop app that pulls congressional stock trades from official filings into a searchable SQLite database.
 
-**ML/AI:** TensorFlow/Keras, Scikit-learn, NumPy, Pandas, Matplotlib, Supervised Learning, Neural Networks, Hyperparameter Tuning, Regularization (L2/Dropout/Early Stopping), Model Evaluation, Anthropic API, AWS Bedrock, Prompt Engineering, LLMs, Generative AI
+## 🧰 What I work with
 
-**Languages:** Python, SQL, C++, C#, Java, JavaScript, TypeScript, HTML
+- **AI and ML:** RAG, LLM evaluation, prompt engineering, AWS Bedrock, Anthropic API, TensorFlow/Keras, scikit-learn, XGBoost, NumPy, Pandas
+- **Data and backend:** PostgreSQL, SQLite, Airflow, FastAPI, Node.js, ETL pipelines, web scraping
+- **Cloud and tools:** AWS (Lambda, S3, EC2, RDS), Docker, GitHub Actions, Linux
+- **Frontend:** Next.js, React, Tailwind CSS
+- **Languages:** Python, SQL, TypeScript, JavaScript, C++, C#, Java
 
-**Cloud & DevOps:** AWS (Bedrock, Lambda, S3, EC2, RDS), boto3, Docker, Git, GitHub Actions, Linux, REST APIs
-
-**Frameworks & Tools:** FastAPI, Playwright, BeautifulSoup, Next.js, Node.js, React, PySide6/Qt, Tailwind CSS, Sanity CMS
-
-**Concepts:** Data Engineering, ETL, Data Pipelines, Feature Engineering, System Design, Parallel Processing, Data Modeling, Web Scraping, Agile, CI/CD, Automation
-
-## 📫 Find Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-colinpmaloney-blue?style=flat&logo=linkedin)](https://linkedin.com/in/colinpmaloney)
+🌱 **Learning now:** Andrew Ng's Machine Learning Specialization and the ML Engineer Associate certification.
 
 ---
 
-*FAA Private Pilot | Music Producer | Rock Climber | Skier*
+Away from the keyboard I produce music, climb and ski. I also earned my private pilot license in 2022. ✈️
